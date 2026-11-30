@@ -27,6 +27,8 @@ import org.jetbrains.annotations.Nullable;
 public enum JavaVersion {
   ///see http://en.wikipedia.org/wiki/Java_class_file
 
+  Java_26(70, "Java 26", "26"),
+  Java_25(69, "Java 25", "25"),
   Java_24(68, "Java 24", "24"),
   Java_23(67, "Java 23", "23"),
   Java_22(66, "Java 22", "22"),
